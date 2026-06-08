@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+
+# Turborepo
+.turbo/
+
+# Expo
+.expo/
+web-build/
+expo-env.d.ts
+
+# Wrangler
+.wrangler/
+.dev.vars
+
+# build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# local env files
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
